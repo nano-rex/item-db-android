@@ -28,12 +28,6 @@ public class ImportExportActivity extends AppCompatActivity {
         findViewById(R.id.btnImportMerge).setOnClickListener(v -> importJson(false));
         findViewById(R.id.btnImportReplace).setOnClickListener(v -> importJson(true));
         findViewById(R.id.btnImportDeny).setOnClickListener(v -> denyImport());
-        String mode = getIntent().getStringExtra("mode");
-        if ("export".equals(mode)) {
-            exportJson();
-        } else if ("import".equals(mode)) {
-            tvStatus.setText("Paste JSON to import");
-        }
     }
 
     private void exportJson() {
